@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# khaled-translator window | clip | selection | last | providers | set-key NAME | status
+D="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
+exec /usr/bin/python3 "$D/td_cli.py" "$@"
