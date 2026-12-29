@@ -7,6 +7,8 @@ Auto TTS، ثم Speech Dispatcher، ثم `espeak-ng` كآخر بديل.
 
 **متجرّب على:** أوبونتو ٢٦ (MATE وGNOME/Wayland).
 
+[English version](README.en.md)
+
 ## التثبيت (أمر واحد)
 
 ```bash
